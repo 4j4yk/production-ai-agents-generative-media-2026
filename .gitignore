@@ -2,6 +2,11 @@
 .env
 .env.*
 !.env.example
-__pycache__/
-.DS_Store
 .venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Per-run notebook traces and generated intermediates; curate assets under module-02-media-agent/assets/
+module-02-media-agent/outputs/

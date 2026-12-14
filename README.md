@@ -5,6 +5,7 @@ My coursework and project work for the 2026 cohort. Each module will have its ow
 ## Work
 
 - [Module 1: GPU Media Worker](https://github.com/4j4yk/production-ai-agents-generative-media-2026/blob/main/module-01-gpu-media-worker/README.md) — Sana-generated illustrated cloud story, run measurements, and homework answers.
+- [Module 2: Little Cloud Media Agent](https://github.com/4j4yk/production-ai-agents-generative-media-2026/blob/main/module-02-media-agent/README.md) — Sana Endpoint agent, separate image judge, bounded retries, run evidence, and optional Wan video experiment.
 - [Capstone proposal (Markdown)](https://github.com/4j4yk/production-ai-agents-generative-media-2026/blob/main/capstone/proposal.md) — Personalized Cloud Storybook Studio.
 - [Capstone proposal (PDF)](https://github.com/4j4yk/production-ai-agents-generative-media-2026/blob/main/output/pdf/capstone-proposal.pdf).
 
