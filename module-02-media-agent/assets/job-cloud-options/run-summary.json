@@ -1,0 +1,10 @@
+{
+  "source": "live Nebius Job, measured client wall time including startup and wait",
+  "job_id": "aijob-e00p88rfej3y3067ad",
+  "status": "COMPLETED",
+  "images": 4,
+  "seconds": 226.94866866699886,
+  "configured_usd_per_hour": 2.09,
+  "estimated_gpu_usd": 0.1317563104205632,
+  "estimated_usd_per_image": 0.0329390776051408
+}

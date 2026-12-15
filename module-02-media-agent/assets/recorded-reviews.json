@@ -1,0 +1,28 @@
+[
+  {
+    "image": "cloud-hw2_20261211-133412_4t3.png",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable letters/signature appear in the bottom-right corner (reads like 'SVLIO') \u2014 this violates the must-not-show rule for text, letters, and watermarks."
+    ],
+    "fix": "Regenerate the image with an explicit negative instruction: \"no text, no letters, no signature, no watermark, no logos anywhere in the image, clean unmarked bottom-right corner.\" Everything else in the current prompt (pale-blue cloud character with rosy cheeks and tiny yellow scarf, green meadow, sunrise light, watercolor style) can stay the same."
+  },
+  {
+    "image": "cloud-hw2_20261211-133436_xab.png",
+    "verdict": "RETRY",
+    "problems": [
+      "A handwritten signature/watermark is visible in the bottom-right corner of the image (dark ink text over the grass), which violates the 'no readable text, letters, logos, watermark' rule.",
+      "All must-show items are present and correct: one small round pale-blue cloud with rosy cheeks, a tiny yellow scarf, a green meadow with flowers, and warm sunrise light \u2014 but the signature alone forces a retry."
+    ],
+    "fix": "Regenerate the same illustration with a clean bottom-right corner: remove the artist's signature/handwritten mark entirely (no text, initials, or stamps anywhere in the image). Keep everything else \u2014 the small pale-blue cloud with rosy cheeks and yellow scarf over the green meadow at sunrise \u2014 unchanged."
+  },
+  {
+    "image": "cloud-hw2_20261211-133447_sro.png",
+    "verdict": "RETRY",
+    "problems": [
+      "An artist signature/monogram (letter-like mark with a small date) is visible in the bottom-right corner \u2014 this violates the must-not-show rule against readable text, letters, logos, or watermarks.",
+      "All must-show items are present and correct: one small round pale-blue cloud with rosy cheeks, a tiny yellow scarf trailing from it, a green flowered meadow, and warm sunrise light with a low sun \u2014 no second main cloud character appears."
+    ],
+    "fix": "Regenerate the same illustration with a clean bottom-right corner \u2014 add \"no signature, no watermark, no letters, no text, no logos anywhere in the image\" to the prompt (or inpaint/erase the existing mark) so the finished illustration contains no visible text or monogram."
+  }
+]

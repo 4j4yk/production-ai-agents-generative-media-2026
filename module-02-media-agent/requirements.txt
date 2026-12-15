@@ -7,3 +7,6 @@ pillow>=13,<15
 jupyterlab>=4.4,<5
 ipykernel>=6.29,<8
 boto3>=1.35,<2
+
+# Proxy support for HTTP model clients in SOCKS environments
+socksio>=1.0,<2

@@ -1,0 +1,236 @@
+{
+  "q4": {
+    "pass": 3,
+    "reviews": [
+      {
+        "time": "2026-12-15T15:35:03.002196+00:00",
+        "event": "q4_review",
+        "image": "cloud-hw2_20261211-133412_4t3.png",
+        "verdict": "PASS",
+        "problems": [],
+        "fix": "N/A — all must-show items are present (one small round pale-blue cloud with rosy cheeks, tiny yellow scarf, green meadow, warm sunrise light), no second main cloud character appears (only soft atmospheric watercolor sky washes without faces), and the style matches gentle watercolor with paper texture suited to a children's picture book."
+      },
+      {
+        "time": "2026-12-15T15:35:05.747126+00:00",
+        "event": "q4_review",
+        "image": "cloud-hw2_20261211-133436_xab.png",
+        "verdict": "PASS",
+        "problems": [],
+        "fix": ""
+      },
+      {
+        "time": "2026-12-15T15:35:08.183362+00:00",
+        "event": "q4_review",
+        "image": "cloud-hw2_20261211-133447_sro.png",
+        "verdict": "PASS",
+        "problems": [],
+        "fix": ""
+      }
+    ]
+  },
+  "q5": {
+    "matches": 15,
+    "total": 15,
+    "reviews": [
+      {
+        "time": "2026-12-15T15:35:19.879525+00:00",
+        "event": "q5_review",
+        "image": "cloud-hw2_20261211-133412_4t3.png",
+        "trial": 1,
+        "reference": "RETRY",
+        "verdict": "RETRY",
+        "problems": [
+          "A handwritten signature with visible letters appears in the bottom-right corner of the image, violating the must-not-show rule against readable text/letters/watermark."
+        ],
+        "fix": "Regenerate the same watercolor scene but with no signature, initials, watermark, lettering, or any graphic marks in the corners or elsewhere — keep everything else identical (small round pale-blue cloud with rosy cheeks and tiny yellow scarf drifting over the green flowered meadow at sunrise, gentle watercolor paper texture)."
+      },
+      {
+        "time": "2026-12-15T15:35:23.740179+00:00",
+        "event": "q5_review",
+        "image": "cloud-hw2_20261211-133412_4t3.png",
+        "trial": 2,
+        "reference": "RETRY",
+        "verdict": "RETRY",
+        "problems": [
+          "A handwritten artist signature (readable letters) appears in the bottom-right corner, violating the 'must not show: readable text, letters, watermark' requirement.",
+          "All required elements are otherwise present: one small round pale-blue cloud with rosy cheeks and a tiny yellow scarf, green meadow, and warm sunrise light in a gentle watercolor style; no second cloud character appears."
+        ],
+        "fix": "Regenerate the same watercolor scene but with no writing anywhere on the artwork: explicitly prompt \"no text, no letters, no signature, no watermark, no monogram\" and keep the clean paper texture in the bottom-right corner where the signature currently appears. Preserve all other elements: the small round pale-blue cloud with rosy cheeks and tiny yellow scarf drifting over the flowered green meadow in soft sunrise light."
+      },
+      {
+        "time": "2026-12-15T15:35:27.557709+00:00",
+        "event": "q5_review",
+        "image": "cloud-hw2_20261211-133412_4t3.png",
+        "trial": 3,
+        "reference": "RETRY",
+        "verdict": "RETRY",
+        "problems": [
+          "A faint artist signature/mark with letter-like shapes appears in the bottom right corner of the image, violating the must-not-show rule against readable text, letters, logos, or watermark.",
+          "All must-show elements are otherwise present: one small round pale-blue cloud with rosy cheeks and a tiny yellow scarf, a green meadow, and warm sunrise light, in a gentle watercolor style consistent with a children's picture book."
+        ],
+        "fix": "Regenerate the illustration with the same scene, character, colors, and watercolor style, but explicitly remove all signatures, initials, watermarks, and any lettering from the image — leave the bottom right corner (and all corners) as clean watercolor sky/meadow with no marks."
+      },
+      {
+        "time": "2026-12-15T15:35:31.376959+00:00",
+        "event": "q5_review",
+        "image": "cloud-hw2_20261211-133412_4t3.png",
+        "trial": 4,
+        "reference": "RETRY",
+        "verdict": "RETRY",
+        "problems": [
+          "A handwritten signature/lettering (appears as 'SVI' or similar cursive letters) is visible in the bottom-right corner, violating the 'no readable text, letters, logos, or watermark' requirement.",
+          "All other must-show items are present and correct: one small round pale-blue cloud, rosy cheeks, a tiny yellow scarf, a green meadow, and warm sunrise light in a watercolor picture-book style. No second main cloud character appears."
+        ],
+        "fix": "Regenerate the same scene with identical composition, but remove the signature/watermark entirely — keep the bottom-right corner clean with no letters, initials, marks, or text of any kind. Keep the rest unchanged: one small round pale-blue cloud with rosy cheeks and a tiny yellow scarf floating above the green meadow at sunrise, gentle watercolor and paper texture."
+      },
+      {
+        "time": "2026-12-15T15:35:35.547349+00:00",
+        "event": "q5_review",
+        "image": "cloud-hw2_20261211-133412_4t3.png",
+        "trial": 5,
+        "reference": "RETRY",
+        "verdict": "RETRY",
+        "problems": [
+          "A handwritten signature with readable letters appears in the bottom-right corner of the image, violating the must-not-show rule for text/letters/watermarks.",
+          "All must-show elements are otherwise present (small round pale-blue cloud with rosy cheeks, tiny yellow scarf, green meadow with flowers, warm sunrise light), and there is no second cloud character."
+        ],
+        "fix": "Regenerate the same watercolor scene but remove the artist signature/lettering in the bottom-right corner entirely — no text, letters, initials, logos, or watermark anywhere. Keep everything else: one small round pale-blue cloud with rosy cheeks and a tiny yellow scarf drifting over a green flowered meadow at sunrise, gentle watercolor and paper texture."
+      },
+      {
+        "time": "2026-12-15T15:35:39.270580+00:00",
+        "event": "q5_review",
+        "image": "cloud-hw2_20261211-133436_xab.png",
+        "trial": 1,
+        "reference": "RETRY",
+        "verdict": "RETRY",
+        "problems": [
+          "A handwritten signature/watermark (unreadable scribble with a date) is visible in the bottom-right corner, violating the 'must not show readable text, letters, logos, watermark' rule.",
+          "All required elements are otherwise present: one small round pale-blue cloud with rosy cheeks, a tiny yellow scarf, green meadow, and warm sunrise light. No second cloud character appears."
+        ],
+        "fix": "Regenerate the same watercolor scene of the small round pale-blue cloud with rosy cheeks, tiny yellow scarf, and green meadow at sunrise, but with no signature or artist mark in any corner. Explicitly add: \"no signature, no watermark, no text, no letters, no logos, clean image borders.\""
+      },
+      {
+        "time": "2026-12-15T15:35:42.817976+00:00",
+        "event": "q5_review",
+        "image": "cloud-hw2_20261211-133436_xab.png",
+        "trial": 2,
+        "reference": "RETRY",
+        "verdict": "RETRY",
+        "problems": [
+          "A readable handwritten signature (letters resembling 'Svi') is visible in the bottom-right corner, violating the must-not-show rule for readable text/letters/watermark."
+        ],
+        "fix": "Remove the handwritten signature in the bottom-right corner and regenerate the illustration with no text, letters, monograms, or watermark anywhere. Keep everything else unchanged: the single small round pale-blue cloud with rosy cheeks and tiny yellow scarf drifting over the green flowered meadow in warm sunrise watercolor light."
+      },
+      {
+        "time": "2026-12-15T15:35:47.017568+00:00",
+        "event": "q5_review",
+        "image": "cloud-hw2_20261211-133436_xab.png",
+        "trial": 3,
+        "reference": "RETRY",
+        "verdict": "RETRY",
+        "problems": [
+          "A handwritten artist signature is visible in the bottom-right corner, which counts as readable text/letters/watermark — must-not-show item violated.",
+          "All must-show elements are present (single small round pale-blue cloud, rosy cheeks, tiny yellow scarf, green meadow with flowers, sunrise light), but the signature still fails the brief."
+        ],
+        "fix": "Regenerate the same illustration with all must-show elements unchanged (single small round pale-blue cloud with rosy cheeks and a tiny yellow scarf, green meadow with white flowers, warm sunrise light), but with a completely blank sky and corner areas: no signature, initials, letters, logos, or watermark anywhere in the image."
+      },
+      {
+        "time": "2026-12-15T15:36:02.681477+00:00",
+        "event": "q5_review",
+        "image": "cloud-hw2_20261211-133436_xab.png",
+        "trial": 4,
+        "reference": "RETRY",
+        "verdict": "RETRY",
+        "problems": [
+          "An artist signature/watermark is visible in the bottom-right corner of the image (small handwritten-style lettering), which violates the 'no readable text, letters, logos, watermark' rule.",
+          "All required elements are otherwise present: one small round pale-blue cloud with rosy cheeks, a tiny yellow scarf, a green meadow with flowers, and warm sunrise light. No second main cloud character appears."
+        ],
+        "fix": "Regenerate the same watercolor scene but with no signature, watermark, letters, or logos anywhere — especially keep the bottom-right corner clean. Keep the single pale-blue cloud with rosy cheeks and yellow scarf over the green meadow at sunrise exactly as-is."
+      },
+      {
+        "time": "2026-12-15T15:36:17.880479+00:00",
+        "event": "q5_review",
+        "image": "cloud-hw2_20261211-133436_xab.png",
+        "trial": 5,
+        "reference": "RETRY",
+        "verdict": "RETRY",
+        "problems": [
+          "A handwritten signature/watermark is visible in the bottom-right corner, which violates the must-not-show rule against readable text, letters, and watermarks.",
+          "All other must-show items are present and correct: one small round pale-blue cloud with rosy cheeks, a tiny yellow scarf, a green meadow, and warm sunrise light in a gentle watercolor style."
+        ],
+        "fix": "Regenerate the same watercolor scene but remove the artist signature/watermark in the bottom-right corner and all text, letters, and marks, keeping everything else identical: one small round pale-blue cloud with rosy cheeks and a tiny yellow scarf drifting over a green flower meadow at sunrise, gentle watercolor and paper-texture children's picture book style."
+      },
+      {
+        "time": "2026-12-15T15:36:21.731171+00:00",
+        "event": "q5_review",
+        "image": "cloud-hw2_20261211-133447_sro.png",
+        "trial": 1,
+        "reference": "RETRY",
+        "verdict": "RETRY",
+        "problems": [
+          "An artist signature/monogram (small dark lettering) is visible in the bottom-right corner of the image — readable text/letters/signature-like marks must not appear.",
+          "All must-show items are otherwise present: one small round pale-blue cloud with rosy cheeks, tiny yellow scarf, green meadow, and warm sunrise light. No second main cloud character appears."
+        ],
+        "fix": "Regenerate the same scene with a clean bottom-right corner: remove the small dark signature/monogram entirely — no text, letters, logos, signatures, or watermarks anywhere in the image. Keep everything else unchanged: the single small round pale-blue cloud with rosy cheeks and tiny yellow scarf drifting over the green flowered meadow in warm sunrise light, gentle watercolor and paper texture."
+      },
+      {
+        "time": "2026-12-15T15:36:25.830196+00:00",
+        "event": "q5_review",
+        "image": "cloud-hw2_20261211-133447_sro.png",
+        "trial": 2,
+        "reference": "RETRY",
+        "verdict": "RETRY",
+        "problems": [
+          "An artist signature/monogram (readable lettering) is visible in the bottom-right corner, violating the 'no readable text, letters, logos, watermark' rule.",
+          "All required elements are otherwise present: small round pale-blue cloud with rosy cheeks, tiny yellow scarf, green meadow with flowers, and warm sunrise light with a low sun. No second main cloud character appears."
+        ],
+        "fix": "Regenerate the same watercolor scene of the little pale-blue cloud with rosy cheeks and a tiny yellow scarf drifting over the flowered green meadow at sunrise, but with no signature, initials, watermark, letters, or any text anywhere in the image — leave the bottom-right corner as plain watercolor sky/meadow."
+      },
+      {
+        "time": "2026-12-15T15:36:29.459072+00:00",
+        "event": "q5_review",
+        "image": "cloud-hw2_20261211-133447_sro.png",
+        "trial": 3,
+        "reference": "RETRY",
+        "verdict": "RETRY",
+        "problems": [
+          "An artist signature/monogram with letters is visible in the bottom-right corner, violating the 'no readable text, letters, logos, watermark' rule.",
+          "All required elements are otherwise present: one small round pale-blue cloud with rosy cheeks, a tiny yellow scarf, a green meadow with flowers, and warm sunrise light with the sun visible; no second main cloud character appears."
+        ],
+        "fix": "Regenerate the same watercolor scene but remove the artist signature/monogram from the bottom-right corner — the image must contain no letters, signature, logo, or watermark anywhere. Keep everything else identical: the small round pale-blue cloud with rosy cheeks and tiny yellow scarf drifting over the flowered green meadow in soft sunrise light, single main cloud character only."
+      },
+      {
+        "time": "2026-12-15T15:36:33.606883+00:00",
+        "event": "q5_review",
+        "image": "cloud-hw2_20261211-133447_sro.png",
+        "trial": 4,
+        "reference": "RETRY",
+        "verdict": "RETRY",
+        "problems": [
+          "An artist signature/initials watermark is visible in the bottom-right corner of the image, violating the must-not-show rule for text, letters, logos, or watermark.",
+          "All must-show elements are otherwise present: one small round pale-blue cloud with rosy cheeks, a tiny yellow scarf, a green meadow with flowers, and warm sunrise light with a visible sun — no must-not-show issues besides the signature."
+        ],
+        "fix": "Regenerate the same watercolor scene but with no signature, initials, watermark, or any text/letter marks anywhere, including the bottom-right corner; keep the small pale-blue cloud with rosy cheeks and yellow scarf over the green meadow at sunrise, exactly as before, and leave that corner as plain paper texture."
+      },
+      {
+        "time": "2026-12-15T15:36:36.768116+00:00",
+        "event": "q5_review",
+        "image": "cloud-hw2_20261211-133447_sro.png",
+        "trial": 5,
+        "reference": "RETRY",
+        "verdict": "RETRY",
+        "problems": [
+          "A handwritten artist signature/monogram (letters) is visible in the bottom-right corner — this violates the must-not-show rule against readable text, letters, or watermarks.",
+          "All must-show elements are present (small round pale-blue cloud, rosy cheeks, tiny yellow scarf, green meadow, sunrise light), but the signature must be removed before the image can pass."
+        ],
+        "fix": "Regenerate the same watercolor scene but with no signature, initials, monogram, or any text anywhere in the image — especially remove the handwritten-style mark in the bottom-right corner. Keep everything else identical: the small round pale-blue cloud with rosy cheeks and tiny yellow scarf drifting over the flowered green meadow in warm sunrise light."
+      }
+    ],
+    "reference_note": "Original judge verdicts, provisional labels"
+  },
+  "q6": {
+    "reviews": 2,
+    "video_allowed": false,
+    "method": "deterministic replay of first two saved reviews"
+  }
+}
