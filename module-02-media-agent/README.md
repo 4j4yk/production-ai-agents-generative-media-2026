@@ -33,7 +33,9 @@ These four images came from one completed Job. Their generation cost is recorded
 
 ### Wan 2.2 animation preview
 
-[![Animated Little Cloud preview](assets/wan-cloud-preview.gif)](assets/wan_20261214-141748_6n7.mp4)
+<video controls width="560" src="https://raw.githubusercontent.com/4j4yk/production-ai-agents-generative-media-2026/main/module-02-media-agent/assets/wan_20261214-141748_6n7.mp4">
+  <a href="assets/wan_20261214-141748_6n7.mp4">Open the original Little Cloud video</a>
+</video>
 
 [Open the full 5-second MP4](assets/wan_20261214-141748_6n7.mp4).
 
