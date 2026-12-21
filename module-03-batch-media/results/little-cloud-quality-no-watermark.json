@@ -1,0 +1,74 @@
+{
+  "outcome": "minimum acceptance rate",
+  "records": 200,
+  "previous_completed": 25,
+  "pilot_completed": 3,
+  "new_reviews": 25,
+  "new_passes": 6,
+  "job_ids": [
+    "aijob-e00h2956zdsfxcd540",
+    "aijob-e00y1hfsnvgam2w5m7"
+  ],
+  "peak_parallel_jobs": 1,
+  "estimated_total_cost_usd": 2.107313,
+  "original_run": {
+    "records": 200,
+    "completed_records": 25,
+    "outcome": "minimum acceptance rate",
+    "job_ids": [
+      "aijob-e00g3gj4hkshqz7yqa",
+      "aijob-e00d7rnc465gxbtwmn"
+    ],
+    "peak_parallel_jobs": 1,
+    "actual_wall_min": 182.35393546666668,
+    "total_cost_usd": 1.017475,
+    "accepted_illustrations": 1,
+    "reviewed_illustrations": 25,
+    "completed_before_interruption": [
+      "k01",
+      "k02",
+      "k03"
+    ],
+    "generated_on_resume": [
+      "k04",
+      "k05",
+      "k06",
+      "k07",
+      "k08",
+      "k09",
+      "k10",
+      "k11",
+      "k12",
+      "k13",
+      "k14",
+      "k15",
+      "k16",
+      "k17",
+      "k18",
+      "k19",
+      "k20",
+      "k21",
+      "k22",
+      "k23",
+      "k24",
+      "k25"
+    ],
+    "regenerated_count": 0,
+    "original_fingerprints_unchanged": true,
+    "cost_basis": "Estimated GPU create-to-finish time plus judge token usage; excludes storage and other fees.",
+    "configuration": {
+      "orders_sha256": "5661006020f3504949b70f20caa2d3ed6d7d1c6c0d40d37ad983a1c45d1e22ac",
+      "spot_rate": 2.015,
+      "budget_usd": 5.0,
+      "timeout_min": 20,
+      "deadline_min": 360,
+      "min_pass": 0.4,
+      "judge_input_rate": 0.1,
+      "judge_output_rate": 0.3
+    }
+  },
+  "pilot_cost_usd": 0.655782,
+  "started": "2026-12-21T20:07:18.062535+00:00",
+  "ended": "2026-12-21T22:47:25.769571+00:00",
+  "note": "Includes prior pilots. Original 25 preserved. Cropped outputs reviewed; selected gifts recorded in quality-state.json."
+}

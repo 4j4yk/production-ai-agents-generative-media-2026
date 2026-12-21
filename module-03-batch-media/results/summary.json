@@ -1,0 +1,50 @@
+{
+  "records": 200,
+  "completed_records": 151,
+  "outcome": "in progress \u2014 interim snapshot",
+  "job_ids": [
+    "aijob-e00g3gj4hkshqz7yqa",
+    "aijob-e00d7rnc465gxbtwmn",
+    "aijob-e00h2956zdsfxcd540",
+    "aijob-e00y1hfsnvgam2w5m7",
+    "aijob-e00s1xtmvma2kddk2z",
+    "aijob-e00cdj5tzpgzcqpndg",
+    "aijob-e00czr1phdwxv3xhzv"
+  ],
+  "peak_parallel_jobs": 1,
+  "actual_wall_min": 460.483,
+  "total_cost_usd": 2.917222,
+  "accepted_illustrations": null,
+  "reviewed_illustrations": 151,
+  "completed_before_interruption": [
+    "k01",
+    "k02",
+    "k03"
+  ],
+  "generated_on_resume": [
+    "k04",
+    "k05",
+    "k06",
+    "k07",
+    "k08",
+    "k09",
+    "k10",
+    "k11",
+    "k12",
+    "k13",
+    "k14",
+    "k15",
+    "k16",
+    "k17",
+    "k18",
+    "k19",
+    "k20",
+    "k21",
+    "k22",
+    "k23",
+    "k24",
+    "k25"
+  ],
+  "regenerated_count": 0,
+  "note": "Interim estimate includes active Job time to snapshot, earlier pilots and reviews. Job IDs and accepted count will be reconciled in final report. Quality floor revised to 20%; signatures and watermarks ignored."
+}

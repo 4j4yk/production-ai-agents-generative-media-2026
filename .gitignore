@@ -10,3 +10,12 @@ __pycache__/
 
 # Per-run notebook traces and generated intermediates; curate assets under module-02-media-agent/assets/
 module-02-media-agent/outputs/
+
+# Local HW3 run receipts, generated images and traces
+module-03-batch-media/code/runs/
+
+# Private order data stays local
+module-03-batch-media/assets/kids*.csv
+
+# Detailed lesson replays may contain order data
+module-03-batch-media/assets/*/recording.json

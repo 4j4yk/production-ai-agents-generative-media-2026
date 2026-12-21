@@ -1,0 +1,2 @@
+-r ../module-02-media-agent/requirements.txt
+matplotlib

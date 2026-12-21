@@ -1,0 +1,2 @@
+# Normalize HW3 CSV line endings in Git
+module-03-batch-media/assets/*.csv text eol=lf
