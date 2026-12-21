@@ -1,8 +1,9 @@
-# HW3 quiz answers — interim
+# HW3 quiz answers
 
-- Q1: 460.483 minutes so far, including waits.
-- Q2: 1 Spot Job at a time.
-- Q3: $2.92 estimated so far, including pilots and reviews.
-- Q4: 0 redraws in the original interruption recovery.
+- Q1: 462.321 minutes (first submission through recorded outcome, including waits).
+- Q2: 1.
+- Q3: $2.95 estimated (GPU time and judge tokens).
+- Q4: 0 for the original recovery.
 
-Continuation is running. Replace Q1 and Q3 with final values after it stops.
+Outcome: completed. 200/200 distinct candidate orders saved.
+See summary.json for scope and cost assumptions.

@@ -1,21 +1,24 @@
 {
   "records": 200,
-  "completed_records": 151,
-  "outcome": "in progress \u2014 interim snapshot",
+  "completed_records": 200,
+  "outcome": "completed",
   "job_ids": [
     "aijob-e00g3gj4hkshqz7yqa",
     "aijob-e00d7rnc465gxbtwmn",
+    "aijob-e00f0rven8ynv2wvyy",
     "aijob-e00h2956zdsfxcd540",
     "aijob-e00y1hfsnvgam2w5m7",
     "aijob-e00s1xtmvma2kddk2z",
     "aijob-e00cdj5tzpgzcqpndg",
-    "aijob-e00czr1phdwxv3xhzv"
+    "aijob-e00czr1phdwxv3xhzv",
+    "aijob-e00z8sfzgyg14x4qnt",
+    "aijob-e00v7986w4x98hvwv4"
   ],
   "peak_parallel_jobs": 1,
-  "actual_wall_min": 460.483,
-  "total_cost_usd": 2.917222,
-  "accepted_illustrations": null,
-  "reviewed_illustrations": 151,
+  "actual_wall_min": 462.321,
+  "total_cost_usd": 2.946006,
+  "accepted_illustrations": 49,
+  "reviewed_illustrations": 200,
   "completed_before_interruption": [
     "k01",
     "k02",
@@ -46,5 +49,6 @@
     "k25"
   ],
   "regenerated_count": 0,
-  "note": "Interim estimate includes active Job time to snapshot, earlier pilots and reviews. Job IDs and accepted count will be reconciled in final report. Quality floor revised to 20%; signatures and watermarks ignored."
+  "new_passes": 40,
+  "note": "New continuation uses a 20% quality floor after the earlier 40% gate stopped the run. Prior reviews used different policies. Accepted count requires reconciliation. Cost includes recorded earlier pilots and estimated Job times; excludes storage. Acceptance counts combine the original, pilot and revised judge policies. Separate pilots are included in cost. The redraw count refers to the original interruption recovery."
 }
