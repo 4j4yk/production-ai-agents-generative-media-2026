@@ -11,6 +11,14 @@ The [Factory Scale Challenge](https://datatalks.club/courses/production-ai-agent
 - The local order checks, offline lesson replays and simulated driver tests passed. Token Factory model access was verified. Nebius CLI sign-in and S3 access for the HW3 path still need setup.
 - Live Jobs and quality pilots were run. See the recorded results and continuation notes below.
 
+## Little Cloud gallery
+
+Three illustrations from the HW3 run that received a PASS from the image judge. These examples omit the private order records.
+
+| Helicopter | Roller skates | Bicycle |
+| --- | --- | --- |
+| ![Cloud with helicopter](assets/gallery/little-cloud-01.png) | ![Cloud with roller skates](assets/gallery/little-cloud-02.png) | ![Cloud with bicycle](assets/gallery/little-cloud-03.png) |
+
 ## Order data
 
 The personalized order CSV files and detailed receipts are kept locally. Download the [course 200-order CSV](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/examples/mediafactory/data/kids.csv) as `assets/kids-source.csv`, then run `python prepare_orders.py` to create `assets/kids.csv`. These files are ignored by Git. For offline lesson replays, also obtain the course recordings from the Module 3 course code and place them under `assets/batch-costs/` and `assets/run-limits/`.
